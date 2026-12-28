@@ -1,0 +1,22 @@
+[Unit]
+Description=Illustrative Java CI/CD staging application
+After=network.target
+
+[Service]
+Type=simple
+User=demo-deploy
+Group=demo-deploy
+WorkingDirectory=/opt/java-ci-cd-demo
+ExecStart=/usr/bin/java -Xms32m -Xmx256m -jar /opt/java-ci-cd-demo/current/hello.jar --serve
+Restart=on-failure
+RestartSec=3
+SuccessExitStatus=143
+TimeoutStopSec=15
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+UMask=0027
+
+[Install]
+WantedBy=multi-user.target

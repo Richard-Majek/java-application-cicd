@@ -1,0 +1,32 @@
+# Build artifacts
+build/
+target/
+*.class
+*.jar
+
+# Secrets and private infrastructure
+.env
+.env.*
+*.key
+*.pem
+*.crt
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+known_hosts*
+credentials/
+secrets/
+
+# Backups and diagnostics
+*.sql
+*.sql.gz
+*.log
+*.pcap
+*.pcapng
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+.DS_Store
+Thumbs.db
